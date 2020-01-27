@@ -24,6 +24,6 @@ To commit your work an CLI and type `git commit -m "[your message]"` and hit ent
 
 ## Push to GitHub
 
-To push your changes to GitHub open an CLI and type `git push` and hit enter.
+To push your changes to GitHub open an CLI and type `git push --set-upstream origin [branch name]` and hit enter.
 
 Your branch/changes is now pushed to GitHub.
