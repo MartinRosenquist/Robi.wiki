@@ -12,7 +12,7 @@ To clone the repository open an CLI and type `git clone https://github.com/Marti
 
 **Before you begin your work, you need to make a new branch.**
 
-To do this open an CLI and type `git checkout -b [the name of your new branch]` and hit enter.
+To do this open an CLI and type `git checkout -b [name_of_your_new_branch]` and hit enter.
 
 You are now switched to your new branch and can begin your work.
 
